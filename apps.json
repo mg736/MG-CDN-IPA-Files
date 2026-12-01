@@ -217,6 +217,13 @@
       "build": "1",
       "expires": "2026-12-01T16:00:00Z",
       "ipa_url": "https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-kahanicut-1-0-0-1-b2/KahaniCut.ipa"
+    },
+    "civilserviceclub": {
+      "title": "Civil Service Club",
+      "short": "1.3",
+      "build": "1.1",
+      "expires": "2026-12-05T16:00:00Z",
+      "ipa_url": "https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-civilserviceclub-1-3-1-1/CivilServiceClub.ipa"
     }
   }
 }
