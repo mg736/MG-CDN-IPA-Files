@@ -9,15 +9,15 @@
       <array>
         <dict>
           <key>kind</key><string>software-package</string>
-          <key>url</key><string>https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-kahanicut-1-0-0-1-b2/KahaniCut.ipa</string>
+          <key>url</key><string>https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-orthalign-1-9-2-2-1/OrthAlign.ipa</string>
         </dict>
       </array>
       <key>metadata</key>
       <dict>
         <key>bundle-identifier</key><string>com.appypiellc.appypiellc</string>
-        <key>bundle-version</key><string>1</string>
+        <key>bundle-version</key><string>2.1</string>
         <key>kind</key><string>software</string>
-        <key>title</key><string>KahaniCut (Staging)</string>
+        <key>title</key><string>OrthAlign</string>
       </dict>
     </dict>
   </array>
