@@ -238,6 +238,13 @@
       "build": "1",
       "expires": "2026-12-19T16:00:00Z",
       "ipa_url": "https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-pawconnect-1-0-1/PawConnect.ipa"
+    },
+    "nipper": {
+      "title": "Nipper",
+      "short": "1.0",
+      "build": "1797707104",
+      "expires": "2026-12-24T16:00:00Z",
+      "ipa_url": "https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-nipper-1-0-1797707104/Nipper.ipa"
     }
   }
 }
