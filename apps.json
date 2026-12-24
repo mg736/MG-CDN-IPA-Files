@@ -259,6 +259,13 @@
       "build": "1797873463",
       "expires": "2026-12-27T16:00:00Z",
       "ipa_url": "https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-handeltv-1-0-0-1797873463/HandelTV.ipa"
+    },
+    "mercyhighschool": {
+      "title": "Mercy High School",
+      "short": "4.1",
+      "build": "834",
+      "expires": "2026-12-28T16:00:00Z",
+      "ipa_url": "https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-mercyhighschool-4-1-834/MercyHighSchool.ipa"
     }
   }
 }
