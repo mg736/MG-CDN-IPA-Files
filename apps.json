@@ -266,6 +266,13 @@
       "build": "834",
       "expires": "2026-12-28T16:00:00Z",
       "ipa_url": "https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-mercyhighschool-4-1-834/MercyHighSchool.ipa"
+    },
+    "toyomo": {
+      "title": "TOYOMO",
+      "short": "1.0",
+      "build": "1798457937",
+      "expires": "2027-01-01T16:00:00Z",
+      "ipa_url": "https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-toyomo-1-0-1798457937/TOYOMO.ipa"
     }
   }
 }
