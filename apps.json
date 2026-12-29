@@ -24,10 +24,10 @@
     },
     "boddii": {
       "title": "BODDII",
-      "short": "1.1",
-      "build": "1.2",
-      "expires": "2026-09-27T16:00:00Z",
-      "ipa_url": "https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-boddii-1-2/publish.ipa"
+      "short": "4.1",
+      "build": "834",
+      "expires": "2027-01-02T16:00:00Z",
+      "ipa_url": "https://github.com/mg736/MG-CDN-IPA-Files/releases/download/ipa-boddii-4-1-834/BODDII.ipa"
     },
     "kitten": {
       "title": "Kitten DAmour Radio",
